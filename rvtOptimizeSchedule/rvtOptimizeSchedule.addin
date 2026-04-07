@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<AddInId>3190081a-301a-46b2-a753-9534967a2c37</AddInId>
+		<Name>rvtOptimizeSchedule</Name>
+		<Assembly>rvtOptimizeSchedule/rvtOptimizeSchedule.dll</Assembly>
+		<FullClassName>rvtOptimizeSchedule.rvtOptimizeScheduleApp</FullClassName>
+		<VendorId>Kamentsev</VendorId>
+		<VendorDescription>BIM/Kamentsev</VendorDescription>
+		<Version>1.0</Version>
+	</AddIn>
+</RevitAddIns>
